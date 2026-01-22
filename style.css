@@ -1,0 +1,81 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.peront{
+    width: 1200px;
+    height: 1200px;
+    border-radius: 30px;
+    background-color: white;
+      display:  grid;;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  padding: 40px;
+}
+.box {
+  width: 160px;
+  height: 160px;
+  background: purple;
+  border-radius: 10px;
+  display: flex;
+  padding: 10px;
+  gap: 10px;
+
+}
+.box div{
+    width: 25px;
+    height: 25px;
+    background-color: orange;
+    border-radius: 5px;
+}
+.box1{
+    justify-content: flex-start;
+    align-items: start;
+}
+.box2{
+    flex-direction: column;
+    align-items: flex-start;
+}
+.box3 {
+  flex-wrap: wrap;
+  align-content: flex-start;
+}
+.box4{
+  flex-wrap:wrap;
+  justify-content: space-between;
+}
+.box5{
+  justify-content: flex-start;
+  align-items: start;
+}
+.box6{
+  display: flex;
+  flex-direction: row-reverse;
+}
+.box7{
+  display: flex;
+
+  justify-content: center;
+}
+.box8{
+  display: flex;
+  justify-content: space-between;
+}
+.box9{
+    justify-content: flex-start;
+    align-items: start;
+}
+.box10{
+  justify-content: flex-start;
+  align-items: flex-end;
+}
+.box11{
+  justify-content: flex-start;
+  align-items: center;
+}
+.box12{
+  justify-content: space-evenly;
+  align-items: flex-start;
+}
